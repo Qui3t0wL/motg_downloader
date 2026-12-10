@@ -1,0 +1,21 @@
+
+:root { color-scheme: light dark; }
+body { font: 18px/1.65 Georgia, serif; max-width: 46rem; margin: 0 auto; padding: 1rem; }
+header a { font: 700 1.1rem system-ui, sans-serif; text-decoration: none; }
+header { border-bottom: 1px solid #8884; margin-bottom: 1.5rem; padding-bottom: .5rem; }
+img { max-width: 100%; height: auto; }
+ul { list-style: none; padding: 0; }
+li { padding: .2rem 0; }
+time, .meta { color: #888; font: .85rem system-ui, sans-serif; margin-right: .5rem; }
+h1 { line-height: 1.25; }
+hr { border: 0; border-top: 1px solid #8884; margin: 1.5rem 0; }
+.titulo-lista { margin-top: 2.5rem; }
+#pesquisa { margin-top: 1rem; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --pagefind-ui-text: #ddd;
+    --pagefind-ui-background: #1b1b1b;
+    --pagefind-ui-border: #555;
+    --pagefind-ui-tag: #333;
+  }
+}
