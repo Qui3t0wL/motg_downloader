@@ -8,7 +8,7 @@ RUN hugo --minify
 FROM node:22-slim AS pesquisa
 WORKDIR /site
 COPY --from=build /src/public ./public
-RUN npm install -g --no-audit --no-fund pagefind && pagefind --version && pagefind --site public
+#RUN npm install -g --no-audit --no-fund pagefind && pagefind --version && pagefind --site public
 
 # 3) serve os ficheiros estaticos
 FROM nginx:alpine
