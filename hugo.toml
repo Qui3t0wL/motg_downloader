@@ -1,0 +1,7 @@
+baseURL = "/"
+languageCode = "pt-PT"
+title = "MOTG (arquivo pessoal)"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[markup.goldmark.renderer]
+unsafe = true
