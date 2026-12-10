@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article data-pagefind-body>
+<h1>{{ .Title }}</h1>
+<p class="meta">{{ if not .Date.IsZero }}{{ .Date.Format "2006-01-02" }}{{ end }}
+{{ with .Params.original }} · <a href="{{ . }}" rel="noreferrer">endereço original</a>{{ end }}</p>
+{{ .Content }}
+</article>
+<p><a href="{{ "/" | relURL }}">← Todos os posts / pesquisar</a></p>
+{{ end }}

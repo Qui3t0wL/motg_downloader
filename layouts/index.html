@@ -1,0 +1,27 @@
+{{ define "head" }}
+<link href="{{ "pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet">
+<script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
+{{ end }}
+{{ define "main" }}
+<div id="pesquisa"></div>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    new PagefindUI({
+      element: "#pesquisa",
+      showImages: false,
+      showSubResults: true,
+      pageSize: 10,
+      translations: { placeholder: "Pesquisar em todos os posts e comentários..." }
+    });
+  });
+</script>
+<h2 class="titulo-lista">Todos os posts</h2>
+{{ range (where site.RegularPages "Section" "posts").GroupByDate "2006" }}
+<section class="ano">
+<h3>{{ if ne .Key "0001" }}{{ .Key }}{{ else }}Sem data{{ end }}</h3>
+<ul>
+{{ range .Pages }}<li>{{ if not .Date.IsZero }}<time>{{ .Date.Format "2006-01-02" }}</time> {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{ end }}</ul>
+</section>
+{{ end }}
+{{ end }}
