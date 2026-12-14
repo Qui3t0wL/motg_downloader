@@ -15,7 +15,7 @@ Neste artigo falaremos um pouco dos dicionários. Um outro será reservado a not
 
  
 
-[![Ant_m_esparteiro.JPG]( "Ant_m_esparteiro.JPG")](http://fotos.sapo.pt/santric/fotos/?uid=1Z73q0idJbfC1GjTg1Hp "Ant_m_esparteiro.JPG") António Marques Esparteiro
+![Ant_m_esparteiro.JPG](foto1.jpeg "Ant_m_esparteiro.JPG") António Marques Esparteiro
 
    
 No já longínquo ano de 1936, o então Primeiro-Tenente António Marques Esparteiro publicou o *Dicionário Ilustrado de Marinharia*. De realçar que a obra foi prefaciada pelo grande linguista que foi o Prof. Leite de Vasconcelos.  
@@ -24,7 +24,7 @@ O anterior dicionário dedicado à Marinharia tinha sido editado em 1855 e intit
   
 Em 1943 surgiu a segunda edição do dicionário do ilustre mourisquense, na altura Capitão-Tenente. Vemos aqui a capa dessa edição..
 
-[![dic 1943.jpg]( "dic 1943.jpg")](http://fotos.sapo.pt/santric/fotos/?uid=UpOtWOeOIW39qQaaOpzz "dic 1943.jpg")
+![dic 1943.jpg](foto2.jpeg "dic 1943.jpg")
 
  Em 1962 o então Comandante Marques Esparteiro publicou um trabalho muito mais completo e atualizado que o anterior, tendo então triplicado as respetivas entradas. Foi o *Dicionário Ilustrado de Marinha*.
 
@@ -32,11 +32,11 @@ Entretanto os anos passaram, a obra esgotou, muita coisa se alterou e a Marinha,
   
 A revisão e atualização foram efetuadas pelo Comandante Martins e Silva, grande autoridade no domínio da Marinharia. A nova versão do dicionário, com 594 páginas, surgiu em finais de 2001. Vemos aqui a capa.
 
-[![dicionario ant marq espart.jpg]( "dicionario ant marq espart.jpg")](http://fotos.sapo.pt/santric/fotos/?uid=MUaKNGrUBcfQ75KJoSQ6 "dicionario ant marq espart.jpg")
+![dicionario ant marq espart.jpg](foto3.jpeg "dicionario ant marq espart.jpg")
 
  Em conjunto com o editor - a Clássica Editora - foi acordado que se alteraria apenas o que manifestamente tivesse de ser atualizado e seriam corrigidas as inevitáveis gralhas que tivessem escapado à revisão.
 
-[![dic.jpg]( "dic.jpg")](http://fotos.sapo.pt/santric/fotos/?uid=N6lvH5KAhVQW0EpHYZhT "dic.jpg")
+![dic.jpg](foto4.jpeg "dic.jpg")
 
  O comandante Esparteiro foi casado com uma inglesa, facto muito comentado noutros tempos pelos mourisquenses, que não a entendiam e que, com certeza, estranhariam o seu aspeto numa terra de rústicos rostos morenos. Até que ponto este casamento terá contribuído para a existência e para a redação destas duas últimas obras? 
 

@@ -9,7 +9,7 @@ draft: false
 
 27.03.07 | João Manuel Maia Alves
 
-![sra_dos_matos.JPG]()
+![sra_dos_matos.JPG](foto1.jpg)
 
 O texto que se segue foi transcrito da brochura editada pela Comissão das Festas de Verão de 1964, com o programa dos festejos e outra informação.
 

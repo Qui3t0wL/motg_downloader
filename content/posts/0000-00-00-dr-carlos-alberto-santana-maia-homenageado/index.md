@@ -17,7 +17,7 @@ Cantanhede
   
 O médico, o político, o cidadão  
   
-![c_a_s_maia.gif]()  
+![c_a_s_maia.gif](foto1.gif)  
   
 Santana Maia foi ontem agraciado pelo ministro da Saúde com a atribuição da medalha de ouro de Serviços Distintos do Ministério da Saúde.  
   

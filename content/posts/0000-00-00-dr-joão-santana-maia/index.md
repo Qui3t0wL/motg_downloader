@@ -13,7 +13,7 @@ draft: false
 
 **Recordar um ilustre mourisquense**
 
-![J. Santana Maia.JPG]()
+![J. Santana Maia.JPG](foto1.jpg)
 
 Para os meus conterrâneos e leitores mais jovens, que estão em contacto diário com as notícias da Net, escrevo este artigo que traz, à luz do presente, alguns traços da vida de um grande mourisquense que, como emérito e abnegado médico e ilustre professor, dedicou toda a sua vida e os seus saberes à terra que lhe deu vida e cuja memória, por fazer parte da memória identitária de Mouriscas, temos o dever sagrado de preservar e divulgar para conhecimento das novas gerações.Trata-se de João Gualberto Santana Maia, nascido em 12 de Julho de 1907, no lugar de Casal da Figueira, da nossa freguesia de Mouriscas. Fazia parte de uma numerosa família constituída pelos seus pais Severino Lopes Maia Pita e Maria Lopes e pelos seus sete filhos: o Manuel, a Maria, a Ermelinda, a Eugénia, o António, a Martinha e o João Gualberto, o mais novo. Era trineto de António Ferreira Sant Anna, nascido em 1789, em Alagoa, concelho de Portalegre, e de Luíza Lopes, nascida por volta de 1801, na Cabeço de Alconde, da freguesia de S. Vicente, do concelho de Abrantes. Deste casal descendem os *Santanas com origem em Mouriscas*.
 

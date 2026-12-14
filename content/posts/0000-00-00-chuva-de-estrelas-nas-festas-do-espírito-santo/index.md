@@ -87,7 +87,7 @@ Alguns artistas visitaram-nos várias vezes. Foi o caso de Maria de Lourdes Rese
 
 Tristão da Silva cantou duas vezes no mesmo ano. Da primeira pouca gente o ouviu por causa de chuva intensa. Voltou, sem pedir muito dinheiro. Convidou para padrinhos dum filho que ia nascer o Dr. Santana Maia, grande animador das festas, e a esposa, D. Cremilde. Tristão da Silva cantava magnificamente, mas afligia ouvi-lo agradecer os aplausos porque sofria de forte gaguez. Nesta foto vemos Tristão da Silva e o Dr. Santana Maia.
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=1tpfwmfH3zARySQ4cwcu)
+![](foto1.jpeg)
 
 Um dos artistas que nos visitou foi Luís Piçarra, um cantor com uma potente voz imortalizada por cantar o hino do Benfica. Numa noite de magia e encanto cantou várias peças do seu repertório e uma ária do Barbeiro de Sevilha, ópera que se interpreta em geral  com acompanhamento duma grande orquestra e num ambiente solene, bem diferente do duma festa popular. O artigo anterior deste blogue é dedicado a essa noite fabulosa.
 

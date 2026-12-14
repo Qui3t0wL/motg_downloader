@@ -9,7 +9,7 @@ draft: false
 
 15.09.09 | João Manuel Maia Alves
 
-![alcinio_serras.gif]()
+![alcinio_serras.gif](foto1.gif)
 
 De Mouriscas - esta terra tão especial - têm saído pessoas que se distinguiram em variados domínios. Alcínio Serras é uma delas. O charadismo é a área a que se vem há muitos anos dedicando com notável empenho.
 

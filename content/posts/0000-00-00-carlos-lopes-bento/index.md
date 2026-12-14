@@ -9,7 +9,7 @@ draft: false
 
 04.05.05 | João Manuel Maia Alves
 
-[![carlos_bento.jpg]( "carlos_bento.jpg")](http://fotos.sapo.pt/santric/fotos/?uid=nmrODENlT6cEmz9y2Y2Z "carlos_bento.jpg")
+![carlos_bento.jpg](foto1.jpeg "carlos_bento.jpg")
 
  Carlos Lopes Bento tem escrito alguns dos melhores artigos publicados neste blogue. Justo é, por isso, que um artigo lhe seja dedicado.  
   

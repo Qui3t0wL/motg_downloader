@@ -9,7 +9,7 @@ draft: false
 
 12.05.05 | João Manuel Maia Alves
 
-[![cadeira_de_barbeiro.jpg]( "cadeira_de_barbeiro.jpg")](http://fotos.sapo.pt/santric/fotos/?uid=ZwViswj09J05Ew0kqZzl "cadeira_de_barbeiro.jpg")
+![cadeira_de_barbeiro.jpg](foto1.jpeg "cadeira_de_barbeiro.jpg")
 
 Que história engraçada  
 Esta que vou contar!  

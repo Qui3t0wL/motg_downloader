@@ -17,7 +17,7 @@ Agora o padre vai dirigir-se aos noivos. Usando uma linguagem enérgica bem cond
 
 É no meio da porta da igreja que os noivos recebem os bons desejos de familiares e convidados. Entretanto, o sino repica festivamente. Alguns circunstantes dizem que o sacristão recebeu uma boa gorjeta para o sino tocar tanto tempo. Só aqui a muitos anos, haverá uma saída da igreja para a estrada em frente. Noivos e acompanhantes circundam pela esquerda a igreja e o salão paroquial e vão colocar-se nas escadas que dão para um largo onde, ao domingo de manhã, umas pessoas convivem e outras vendem os seus produtos. Na foto vemos a torre da igreja, as janelas e portas do salão, que deixará de existir quando se construir uma nova igreja, e as escadas, que já devem ter visto muita história.
 
-[![salao.JPG]( "salao.JPG")](http://fotos.sapo.pt/santric/fotos/?uid=ggCJYfLLzOEbDnB0ehAV "salao.JPG")
+![salao.JPG](foto1.jpeg "salao.JPG")
 
 Foi por aqui que em 3 de fevereiro de 1907 o futuro presidente António José de Almeida fez um comício republicano e é bem possível que um assistente, em face de tanta promessa, tenha proferido a genial frase *o meu burro não ronca pela albarda, mas pela ração*, a qual durante muito tempo com frequência se ouvia em Mouriscas Imaginem então os noivos ao fundo da escada, ladeados por padrinhos e madrinhas, pais, outros familiares e miúdos. Atrás ficam os convidados. Agora um fotógrafo da família dos Latoeiros, do Carril, vai tirar uma foto com uma máquina fotográfica, uma grande caixa sobre um tripé. Da máquina cai um pano preto onde o fotógrafo enfia a cabeça e espreita para dentro a fim de tirar a melhor foto - é a tecnologia destes tempos.
 

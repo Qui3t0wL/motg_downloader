@@ -9,7 +9,7 @@ draft: false
 
 06.05.14 | João Manuel Maia Alves
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=yJlCnRk7Tjo9D8Z9mU5h)
+![](foto1.jpeg)
 
 Alcino Luís Simão de Matos Serras nasceu em Abrantes, sendo filho dos mourisquenses Alcínio Dias de Matos Serras, que foi bancário e professor, e Maria Antonieta Cadete Simão de Matos Serras, professora do ensino primário de várias gerações de crianças, em Mouriscas e noutras localidades. O pai pertence ao reduzido número de charadistas portugueses a sério, tendo-lhe sido dedicado um artigo que se pode ler clicando  **[aqui](http://motg.no.sapo.pt/p24.htm)**.  Alcino Serras seguiu as pisadas do pai no que respeita ao charadismo, além de se ter cotado como atleta profissional de alta craveira. Casou com com Maria do Rosário Martins, também charadista.
 

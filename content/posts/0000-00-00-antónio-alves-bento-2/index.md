@@ -13,7 +13,7 @@ Por José Carlos Rodrigues
 
 Fui quase conterrâneo (nasci em Mação, na típica Rua de S. Bento) e grande amigo do mourisquense António Alves Bento e, como ele, um ferrenho praticante de Aeromodelismo, a modalidade desportiva a que, na altura, chamávamos desporto-ciência.
 
-![ABento_JCRod.jpg]()  
+![ABento_JCRod.jpg](foto1.jpg)  
 O autor, de joelhos, e António Bento. de pé, junto duma Fortaleza B29
 
 Hoje, já não é tão ciência como isso, porque os aeromodelistas deixaram de desenhar e construir os seus próprios modelos, de raiz, e passaram a comprá-los nas lojas da especialidade já prontinhos a voar.

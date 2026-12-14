@@ -9,7 +9,7 @@ draft: false
 
 31.03.21 | João Manuel Maia Alves
 
-![carlos_lopes_bento.jpg]( "carlos_lopes_bento.jpg")
+![carlos_lopes_bento.jpg](foto1.jpeg "carlos_lopes_bento.jpg")
 
 **DADOS PESSOAIS**
 

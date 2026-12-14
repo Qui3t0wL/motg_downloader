@@ -9,7 +9,7 @@ draft: false
 
 27.08.06 | João Manuel Maia Alves
 
-![ph_ajalmeida2.jpg]()
+![ph_ajalmeida2.jpg](foto1.jpg)
 
 António José de Almeida
 
