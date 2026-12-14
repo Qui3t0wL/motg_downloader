@@ -13,7 +13,7 @@ Em 11 de setembro de 1977 Mouriscas prestou uma merecida e sincera homenagem ao 
 
 **MOURISCAS ESTEVE EM FESTA na homenagem ao seu médico DR. JOÃO SANTANA MAIA**
 
-![Homenagem_o_Dr. S_Maia_1.jpg]()
+![Homenagem_o_Dr. S_Maia_1.jpg](foto1.jpg)
 
 O dia 11 de setembro de 1977 é uma data que vai ficar nas recordações das gerações Mourisquenses presentes e futuras. Não uma data como qualquer outra. Uma data que faz recordar a vida, o espírito e o contributo dado ao seu nível cultural, prestado por um homem chamado João Santana Maia.
 
@@ -43,7 +43,7 @@ Em homenagem ao Mourisquense Dr. João Santana Maia passamos a transcrever parte
 
 Em boa verdade eu entendia que a freguesia nada me devia e que se entendesse, repito, que a freguesia alguma coisa me devia eu quero esclarecer que a festa que a freguesia me fez pagou, ou pagaria, com grande vantagem, com grande superavit, todo o esforço que eu fiz por ela. A maneira como eu encarei a festa devo dizer que excedeu toda a minha expectativa e fiquei profundamente sensibilizado e que realmente essa festa me marcou para o resto da minha vida.
 
-![Homenagem_Dr._ S_Maia.jpg]()
+![Homenagem_Dr._ S_Maia.jpg](foto2.jpg)
 
 Foto da homenagem ao Dr. Santana Maia
 

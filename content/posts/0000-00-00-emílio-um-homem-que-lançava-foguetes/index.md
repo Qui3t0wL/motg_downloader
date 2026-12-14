@@ -9,7 +9,7 @@ draft: false
 
 23.02.09 | João Manuel Maia Alves
 
-![Emilio Patacas.jpg]()
+![Emilio Patacas.jpg](foto1.jpg)
 
 Há interessantes e invulgares ocupações que desconhecemos. Foi o caso do trabalho de Emílio dos Santos Costa, que toda a gente conhece por Emílio Patacas, nascido em 6 de Janeiro de 1930, nos Engarnais Cimeiros, em Mouriscas. ”Patacas” é alcunha que herdou do pai, Vicente dos Santos Costa. A mãe chamava-se Francisca Lopes Grilo. Emílio casou com Maria do Rosário Canha, conhecida por Maria Barroca.
 

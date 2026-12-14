@@ -17,7 +17,7 @@ A Juíza Conselheira Maria Laura Santana Maia tem raízes mourisquenses. É fact
 
 Nesta foto vemos a Juíza Conselheira Maria Laura Santana Maia no dia em que tomou posse, acompanhada do seu primo Manuel Lopes Maia Gonçalves, mourisquense que foi juiz conselheiro do Supremo Tribunal de Justiça, grande especialista em Direito Penal, de que publicou livros com muitas edições, e um dos maiores juristas portugueses do século XX.
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=7unCtRFM6N42Ofb084QC)
+![](foto1.jpeg)
 
 Maria Laura Santana Maia nasceu em Ponte de Sor, a 8 de outubro de 1937, e recebeu o nome de Maria Laura de Carvalho Santana Maia. O pai chamava-se António Maria Santana Maia, nasceu no Casal da Figueira, em Mouriscas, no ano de 1903, e foi advogado, notário e lavrador durante muitos anos em Ponte de Sor. Os seus irmãos, tios de Maria Laura, foram João Gualberto Santana Maia, médico em Mouriscas e dono do Colégio Infante de Sagres, Manuel Agostinho Santana Maia, médico no Hospital da Misericórdia de Abrantes, Ermelinda Lopes Maia, Eugénia Lopes Maia, Martinha Lopes Maia e Maria José Lopes Maia. Todos nasceram no Casal da Figueira, em Mouriscas
 

@@ -19,9 +19,9 @@ Em 2013, ano em que Joaquina de Matos faria 100 anos, Luís Osório escreveu um 
 
 **A mulher da minha vida**
 
-![LUIS_OSORIO.jpeg]()
+![LUIS_OSORIO.jpeg](foto1.jpeg)
 
-![JOAQQUINA_DE_MATOS.webp]()
+![JOAQQUINA_DE_MATOS.webp](foto2.jpeg)
 
 **Soube da sua morte pelo telefone. Chorei como se as lágrimas pudessem durar para sempre; ao fim de um longo tempo julguei que elas nunca mais deixariam de me correr. Mas as lágrimas terminam como tudo o resto, como a vida dos que amamos e nos fizeram, para o bem e para o mal, ser estes. Que me fizeram ser este.**
 

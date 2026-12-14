@@ -9,7 +9,7 @@ draft: false
 
 27.01.10 | João Manuel Maia Alves
 
-![S_Sebast.JPG]()
+![S_Sebast.JPG](foto1.jpg)
 
 Imagem de fontanário em Mouriscas
 

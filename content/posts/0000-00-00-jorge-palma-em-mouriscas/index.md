@@ -9,7 +9,7 @@ draft: false
 
 14.08.04 | João Manuel Maia Alves
 
-![BLITZ – Como é que Jorge Palma festejou os 70 anos? Tocou uma canção nova]()
+![BLITZ – Como é que Jorge Palma festejou os 70 anos? Tocou uma canção nova](foto1.jpg)
 
 Nos anos 40, 50, 60 e 70 do século passado muitos jovens de fora de Mouriscas estudaram no Colégio Infante de Sagres. Muitos vieram de longe - de Elvas, de Coruche, de Lisboa e de outras terras.   
   

@@ -13,7 +13,7 @@ draft: false
 
 No último artigo falámos do primeiro prémio conquistado por Francisco Dias na especialidade de carpintaria de moldes no Concurso Internacional de Formação Profissional realizado em 1957, em Madri. Podemos ver na imagem Francisco Dias ladeado pelos concorrentes alemão e francês da mesma especialidade. Vemos também o galardão que então conquistou e recebeu das mãos do chefe de estado espanhol.
 
-![f_m_dias (1).png]()
+![f_m_dias (1).png](foto1.png)
 
 Não poderíamos deixar de transcrever parte dum texto do Catálogo do Concurso Nacional de Formação Profissional – Braga 2002, o qual mostra o capital de prestígio que Francisco Dias conseguir granjear. Esse texto, dedicado a três personalidades importantes da formação profissional, tem o título **TRÊS GERAÇÕES DE SUCESSO – O MESTRE, O JURADO E O MEDALHADO**. O que se segue é a parte do texto dedicada ao Mestre, que é, como já adivinharam, Francisco Dias.
 

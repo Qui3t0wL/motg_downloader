@@ -9,7 +9,7 @@ draft: false
 
 06.09.06 | João Manuel Maia Alves
 
-![prof_bento_e_alunos.JPG]()
+![prof_bento_e_alunos.JPG](foto1.jpg)
 
 A presente foto, com o professor primário Manuel Alves Bento e seus alunos da 4ª classe, traz-me à memória vicissitudes da escola primária do meu tempo (1940-1944) e do tempo em que: os pais não iam todos os dias levar e buscar os filhos/as à escola. Apenas aqui se deslocavam, quando as crianças entravam para a 1ª classe, no dia da abertura das aulas, que começavam na primeira semana de Outubro ou quando tinham algum assunto a tratar com o sr. Professor ou por este eram chamados para resolver algum assunto relacionado com o aproveitamento ou comportamento dos jovens;
 

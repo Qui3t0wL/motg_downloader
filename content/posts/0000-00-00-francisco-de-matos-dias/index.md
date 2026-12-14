@@ -13,7 +13,7 @@ draft: false
 
 ### MÉRITO QUE ATINGIU A EXCELÊNCIA
 
-![f_m_dias.jpg]( "f_m_dias.jpg")
+![f_m_dias.jpg](foto1.jpeg "f_m_dias.jpg")
 
 O autor deste artigo recorda o entusiasmo com que no fim dos anos 50 o saudoso Dr. João Santana Maia comentou a notícia de um jovem mourisquense ter obtido um prémio em Espanha. Quem era este jovem mourisquense? Que proeza tinha cometido para ser premiado no estrangeiro? É o que vamos ver.
 
@@ -51,7 +51,7 @@ Poder-se-ia dizer que Francisco Dias teve a sorte de lhe aparecerem oportunidade
 
 Podemos ver na imagem Francisco Dias ladeado pelos concorrentes alemão e francês da mesma especialidade. Vemos também o galardão que então conquistou e recebeu das mãos do chefe de estado espanhol.
 
-![f_m_dias_1.png]( "f_m_dias_1.png")
+![f_m_dias_1.png](foto2.png "f_m_dias_1.png")
 
 Não poderíamos deixar de transcrever parte dum texto do Catálogo do Concurso Nacional de Formação Profissional – Braga 2002, o qual mostra o capital de prestígio que Francisco Dias conseguir granjear. Esse texto, dedicado a três personalidades importantes da formação profissional, tem o título **TRÊS GERAÇÕES DE SUCESSO – O MESTRE, O JURADO E O MEDALHADO**. O que se segue é a parte do texto dedicada ao Mestre, que é, como já adivinharam, Francisco Dias.
 

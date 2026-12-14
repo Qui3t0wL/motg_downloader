@@ -9,7 +9,7 @@ draft: false
 
 20.12.09 | João Manuel Maia Alves
 
-Este artigo foi publicado em 23-11-2009. Por erro, foi apagado quando foi introduzido novo artigo sobre Francisco Dias. Teve de ser gravado outra vez, surgindo com nova data de publicação.![f_m_dias.jpg]()
+Este artigo foi publicado em 23-11-2009. Por erro, foi apagado quando foi introduzido novo artigo sobre Francisco Dias. Teve de ser gravado outra vez, surgindo com nova data de publicação.![f_m_dias.jpg](foto1.jpg)
 
 (Escrito de harmonia com o Acordo Ortográfico)
 

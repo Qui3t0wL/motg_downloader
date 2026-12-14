@@ -9,7 +9,7 @@ draft: false
 
 09.04.08 | João Manuel Maia Alves
 
-![J_Sebastiao.JPG]()
+![J_Sebastiao.JPG](foto1.jpg)
 
 João Manuel Grossinho Sebastião é um sociólogo mourisquense com um percurso pessoal, profissional e académico que merece ser posto em relevo.  Conhecido por João Sebastião, assim será referido no resto deste artigo, que  pretende dar uma ideia da sua história, de quem é e do que tem feito. Antes vejamos o que significam as palavras *sociologia* e *sociólogo*.
 
