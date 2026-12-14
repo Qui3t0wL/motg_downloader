@@ -1,0 +1,17 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<link href="{{ "pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet">
+<div id="pesquisa"></div>
+<script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    new PagefindUI({
+      element: "#pesquisa",
+      showImages: false,
+      showSubResults: true,
+      pageSize: 10,
+      translations: { placeholder: "Pesquisar em todos os posts e comentários..." }
+    });
+  });
+</script>
+{{ end }}
