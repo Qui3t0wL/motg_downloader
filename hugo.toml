@@ -1,7 +1,33 @@
 baseURL = "/"
 languageCode = "pt-PT"
 title = "MOTG (arquivo pessoal)"
+theme = "PaperMod"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+enableRobotsTXT = false
 
 [markup.goldmark.renderer]
 unsafe = true
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = false
+  ShowShareButtons = false
+  ShowCodeCopyButtons = false
+  ShowBreadCrumbs = false
+  ShowPostNavLinks = true
+  mainSections = ["posts"]
+  [params.homeInfoParams]
+    Title = "MOTG (arquivo pessoal)"
+    Content = "Posts do blog original, com comentários. Usa a pesquisa para encontrar qualquer texto."
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 1
+  [[menu.main]]
+    identifier = "buscar"
+    name = "Pesquisar"
+    url = "/buscar/"
+    weight = 2
