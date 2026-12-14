@@ -9,7 +9,7 @@ draft: false
 
 07.12.06 | João Manuel Maia Alves
 
-![mons_maia-1.jpg]()
+![mons_maia-1.jpg](foto1.jpg)
 
 Monsenhor Martinho Lopes Maia nasceu na Quinta de Santo António, no Tojal, em 3 de agosto de 1877, e faleceu em Elvas, em 15 de novembro de 1963. Foi sepultado em Mouriscas, em campa rasa. Foram seus pais Joaquim Lopes Maia Pita e Maria de Oliveira. Era bisneto de António Ferreira Santana, homem de destaque na época, nascido em Alagoa, concelho de Portalegre, em 1789 e de Luísa Lopes, nascida por volta de 1801, na Cabeça de Alconde, freguesia de S. Vicente, do concelho de Abrantes. Deste casal descendem os *Santanas com origem em Mouriscas*.
 

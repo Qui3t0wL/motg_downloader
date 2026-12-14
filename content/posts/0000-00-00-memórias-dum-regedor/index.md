@@ -9,7 +9,7 @@ draft: false
 
 22.01.09 | João Manuel Maia Alves
 
-![martinho_maia.jpg]()
+![martinho_maia.jpg](foto1.jpg)
 
 Martinho Maia, o último regedor
 

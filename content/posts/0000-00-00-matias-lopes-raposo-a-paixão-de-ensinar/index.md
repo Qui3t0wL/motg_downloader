@@ -9,7 +9,7 @@ draft: false
 
 26.02.12 | João Manuel Maia Alves
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=gTH5k7yLC3I0J0ucD6D1)
+![](foto1.jpeg)
 
 O Prof. Matias Lopes Raposo é uma figura que se agiganta na história de Mouriscas. Da sua ação educativa beneficiaram largamente muitos mourisquenses e não mourisquenses. Poucos naturais de Mouriscas contribuíram tanto para a melhoria de vida dos seus semelhantes. Sem ele, teria sido diferente a história da terra que o viu nascer. Por tudo o que fez por Mouriscas e pelos outros merece ser recordado.
 
@@ -27,7 +27,7 @@ Matias Lopes Raposo, um homem muito culto e excelente e exigente professor, come
 
 A atividade atingiu grandes proporções e o Prof. Raposo, que também estava encarregado do Registo Civil e tinha de dar as suas aulas de professor do ensino primário, teve de dividir tarefas com a esposa, D. Maria Amélia Moreira, natural de Vila Fernando, perto de Elvas, a filha, D. Cremilde e o genro, Dr. João Santana Maia, médico, que tinha em Coimbra adquirido formação noutras áreas.
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=MadvfL9BzULMfl03RMyd)
+![](foto2.png)
 
 Prof. Raposo, D. Cremilde, Dr. Santana Maia e D. Maria Amélia
 
@@ -41,7 +41,7 @@ No dia de 5 de Maio de 1968, sete anos decorridos sobre o seu falecimento, foi p
 
 Na foto seguinte podemos ver o monumento ao Prof. Raposo, em frente do colégio que fundou.
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=J9D5AlA7M3JIzdEdF1yR)
+![](foto3.jpeg)
 
 Depois de um almoço de confraternização, realizou-se uma sessão solene em que usaram da palavra, pelos alunos da altura, Joaquim Augusto Martins Rodrigues e, pelos antigos, o Prof. António Marques Heitor. Encerrou a sessão o Diretor do Colégio e genro do homenageado, Dr. Santana Maia.
 

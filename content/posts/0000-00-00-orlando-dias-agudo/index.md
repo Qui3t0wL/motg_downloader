@@ -9,7 +9,7 @@ draft: false
 
 19.12.05 | João Manuel Maia Alves
 
-![clip_image001.jpg]()
+![clip_image001.jpg](foto1.jpg)
 
 Orlando Dias Agudo é um mourisquense com uma brilha6nte e longa carreira na comunicação social. Das pessoas nascidas em Mouriscas é, com certeza, a que mais conhecida se tornou. Natural é, portanto, que lhe dediquemos um artigo.  
 

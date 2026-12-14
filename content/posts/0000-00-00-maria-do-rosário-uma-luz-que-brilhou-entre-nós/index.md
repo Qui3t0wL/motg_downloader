@@ -9,7 +9,7 @@ draft: false
 
 27.12.08 | João Manuel Maia Alves
 
-![m_rosario.jpg]()
+![m_rosario.jpg](foto1.jpg)
 
 Maria do Rosário Gonçalves Bento nasceu em Mouriscas, no dia 13 de Maio de 1937. Foram seus pais Maria do Rosário Gonçalves e Joaquim Alves Bento. Pela parte do pai, descendia em quinto grau de António Ferreira Santana, nascido em 1789 em Alagoa, concelho de Portalegre, e de Luísa Lopes, nascida por folta de 1801, na Cabeça de Alconde, da freguesia de S. Vicente, do concelho de Abrantes. Deste casal descendem os *Santanas com origem em Mouriscas*. Ainda por parte do pai, pertencia à família dos *Alves Bento*. A família Alves Bento tem um tronco comum em José Alves e Teresa Pires, que casaram em Mouriscas, provavelmente no Pinheiro. Tiveram dois filhos: o Francisco e o Luís. Talvez para se distinguirem dos muitos Alves que existiam e talvez por motivos religiosos, para se distinguirem dos  Alves não frequentavam a igreja, passaram a chamar-se Francisco Alves Bento e Luís Alves Bento.
 

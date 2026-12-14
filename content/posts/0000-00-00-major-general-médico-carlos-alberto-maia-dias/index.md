@@ -9,7 +9,7 @@ draft: false
 
 23.07.12 | João Manuel Maia Alves
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=6skeOZoPk0uDKZQ1s6o3)
+![](foto1.jpeg)
 
 Carlos Alberto Maia Dias nasceu em 10 de janeiro de 1946, na Quinta de S. António, no Tojal, em Mouriscas. Foram seus pais José Dias Lourenço, conhecido por José Dias, e Martinha da Assunção Maia Valente. Tanto por parte da mãe como pela parte do pai, descende de António Ferreira Santana, nascido em 1789, em Alagoa, concelho de Portalegre, e de Luísa Lopes, nascida por volta de 1801, na Cabeça de Alconde, da freguesia de S. Vicente, do concelho de Abrantes. Deste casal descendem os *Santanas com origem em Mouriscas*.
 

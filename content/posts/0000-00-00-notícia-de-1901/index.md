@@ -19,11 +19,11 @@ A commissão executiva constituida para levar a efeito a construcção d'uma egr
 
 O nosso illustre patrício dr. Sant’Anna volta bre­vemente a esta freguezia, hospedando-se, ao que se nos consta, em casa do seu sobrinho e afilhado Angelo Lourenço de Sant’Anna. Alguma cousa se tem dito contra o nosso benemerito patricio, affirmando-se que sua Ex.ª quer fazer politica com as suas offertas. Não sabe­mos se é verdadeiro tal boato, mas se o for, aben­çoada politica, que fructifica tão generosamente a favor do engrandecimento d'esta freguezia tão despresada pelos poderes pu­blicos. O melhoramento mais importante feito em nossa vida nas Mouriscas foi a casa da residencia parochial, devida aos es­forços e zelo do Sr. Commendador Symphoriano Pólo, onde se gastaram 430$000 réis, quantia muito inferior á offerecida de uma só vez pelo nosso patricio.
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=zr1urzN8PfLUGZSz6hQH)José Ferreira Santana
+![](foto1.jpeg)José Ferreira Santana
 
 Convencidos estamos de que sua Ex.ª pos­suidor d'uma avultada for­tuna e d'uma posição in­dependente, pouco se im­portará com a política; mas se o seu fim for polí­tico, posso asseverar que n'esta freguezia alguma coisa fará, não só pela sua generosidade, mas porque a sua parentella é numerosa. e porque é o mais illustre de todos os nossos patrícios. O que com se­gurança podemos desmen­tir é que:sua ex.ª se mos­tre hostil ao antigo depu­tado por este circulo e actual par do reino o sr. Avellar Machado (3), e até em varias conversações que teve comnosco, mostrou sempre grande sympathia por tão prestante cavalhei­ro. Lastimamos que hou­vesse quem empregasse o seu tempo trabalhando pa­ra levantar discórdias, o que certamente não conseguiu, porque o Sr. Sant’Anna continua mere­cendo a amisade do Sr. Avellar Machado e as sympathias dos nossos patri­cios.
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=AmMUEaZM53Nt7ZnSVMTH)Avelar Machado
+![](foto2.jpeg)Avelar Machado
 
  NOTAS
 

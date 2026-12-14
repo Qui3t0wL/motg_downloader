@@ -9,7 +9,7 @@ draft: false
 
 26.08.04 | João Manuel Maia Alves
 
-![chi_bo_tai.jpg]( "chi_bo_tai.jpg")
+![chi_bo_tai.jpg](foto1.jpeg "chi_bo_tai.jpg")
 
 Mais à frente falaremos destes caracteres chineses e da sua relação com o apelido Esparteiro, de que se fala neste artigo.
 
@@ -35,7 +35,7 @@ O apelido Esparteiro chegou a Macau onde foi dada a uma avenida a designação d
 
 O Almirante Joaquim Marques Esparteiro foi governador de Macau entre 1951 e 1957. O seu nome em caracteres chineses era o que se vê no princípio: 
 
-![chi_bo_tai.jpg]( "chi_bo_tai.jpg")
+![chi_bo_tai.jpg](foto2.jpeg "chi_bo_tai.jpg")
 
 A pronúncia aproximada destes caracteres é *c**h**i* *b**ó* *t**a**i*. Transcrevendo os caracteres para o alfabeto latino pelo sistema pinyin obtém-se *s**h**ǐ* *b**ó* *tà**i.* Vê-se bem que é uma corrupção de Esparteiro.
 

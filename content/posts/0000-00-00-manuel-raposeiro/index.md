@@ -9,7 +9,7 @@ draft: false
 
 26.05.05 | João Manuel Maia Alves
 
-![Foto-Manuel-Raposeiro.jpg]()
+![Foto-Manuel-Raposeiro.jpg](foto1.jpeg)
 
 Manuel Raposeiro é um nome que muita gente associa a fotografia. Vamos dar algumas notas biográficas deste artista mourisquense.
 

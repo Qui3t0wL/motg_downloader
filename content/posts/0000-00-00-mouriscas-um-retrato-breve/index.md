@@ -11,7 +11,7 @@ draft: false
 
 Mouriscas é uma freguesia do concelho de Abrantes, no distrito de Santarém e na província do Ribatejo. Pertence à região do Centro e à sub-região do MédioTejo. Numa das duas imagens seguintes vemos o mapa das freguesias do concelho de Abrantes anterior à reforma administrativa de 2013, que fundiu várias freguesias. Na outra imagem podemos ver a localização de Mouriscas no mapa de Portugal Continental.
 
-![concelho_abrantes.png]()![localizacao_mouriscas.jpg]()
+![concelho_abrantes.png](foto1.png)![localizacao_mouriscas.jpg](foto2.jpeg)
 
 Mouriscas confina com o concelho do Sardoal, a oeste e a norte, e com o concelho de Mação, a nordeste e a leste. É vizinha de três outras freguesias do concelho de Abrantes: a União das Freguesias de Abrantes (São Vicente e São João) e Alferrarede, a freguesia do Pego e a União das Freguesias de Alvega e Concavada. Mouriscas é ribeirinha à margem direita do rio Tejo ao longo de todo o limite sul. A fronteira entre Mouriscas e o concelho de Mação é parte da linha de separação das províncias do Ribatejo e Beira Baixa.
 

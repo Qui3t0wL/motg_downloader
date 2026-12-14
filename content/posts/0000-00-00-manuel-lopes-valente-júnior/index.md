@@ -11,7 +11,7 @@ draft: false
 
 Retrato de memória
 
-![manuel_lopes_valente_jr.JPG]()
+![manuel_lopes_valente_jr.JPG](foto1.jpg)
 
 Nasceu em Mouriscas, mas foi nas Hortas (Alferrarede) e no Rossio de Abrantes que passou a maior parte da sua vida.
 

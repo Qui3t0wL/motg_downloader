@@ -9,7 +9,7 @@ draft: false
 
 25.01.12 | João Manuel Maia Alves
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=MhQZkcnoPjVmfCP1YDpn)
+![](foto1.jpeg)
 
 Hoje compramos calçado já pronto a usar. Noutros tempos era feito por encomenda pelos sapateiros. Como toda a gente precisa de usar botas ou sapatos, os sapateiros eram pessoas importante em qualquer comunidade. Em geral, tinham um estabelecimento e eram muito conhecidos.
 
@@ -25,7 +25,7 @@ A sua primeira oficina foi nos Engarnais Cimeiros, um pouco no interior do lugar
 
 Da sua sapataria podemos ver a seguir um anúncio publicado com o programa das festas de verão de 1964.
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=6LDTDvg1CuGnP1khEfwl)
+![](foto2.jpeg)
 
 Quando Manuel Serrano se estabeleceu, teve de criar freguesia num meio onde já havia outros oficiais do mesmo ofício. Só nos Engarnais Cimeiros havia dois. Foi criando freguesia a pouco a pouco, numa profissão em que era essencial criar e manter uma boa imagem. Uma boa reputação cria-se devagar, mas pode desfazer-se num instante. Um cliente aborrecido podia fazer correr informações desfavoráveis e a procura de serviços podia diminuir. Às vezes, o aborrecimento era devido a circunstâncias que não dependiam do sapateiro; por exemplo, o material usado podia sair de má qualidade. Tudo isto para dizer que os sapateiros tinham de criar clientela e mantê-la num meio em que havia muitos oficiais do mesmo ofício.
 

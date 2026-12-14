@@ -9,7 +9,7 @@ draft: false
 
 19.01.11 | João Manuel Maia Alves
 
-![leonel_maia_jorge.jpg]()
+![leonel_maia_jorge.jpg](foto1.jpg)
 
 Leonel Jorge era o seu nome. Faleceu em 14 de março de 2015. Passou a usar o nome Leonel Maia Jorge depois de ter aparecido assim escrito num anúncio. Gostava de se ter chamado Leonel Santana Maia Jorge, juntando os apelidos do pai e da mãe e tendo no nome o prestigioso apelido Santana, nome de família a que pertencia e muito prezava. Durante mais de 60 anos atendeu com simpatia e boa disposição os seus clientes. Tornou-se uma saudosa memória. No texto que se segue, com alguns anos, conta-se um pouco da sua vida.
 
@@ -31,7 +31,7 @@ Acabada a aprendizagem, Leonel tirou uma licença de barbeiro e começou a traba
 
 Quando Leonel se estabeleceu, em 1951, já trabalhavam na zona da Bagaceira dois barbeiros, Diamantino Nunes, que morava nas Casas Novas, e Jacinto Batista, mas depressa arranjou freguesia. Quinze anos depois, Leonel comprou uma casa que remodelou. Nela tem trabalhado desde então como barbeiro, tendo explorado também durante largos anos uma loja de bebidas. Depois passou também a ser a sua residência.
 
-![anuncio_leonel.jpg]()Anúncio no programa das festas de verão de 1964
+![anuncio_leonel.jpg](foto2.jpg)Anúncio no programa das festas de verão de 1964
 
 Quando Leonel começou a trabalhar Mouriscas era muito diferente do que é hoje. Grande parte dos homens trabalhava de sol a sol, fazendo a barba só de oito em oito dias, ou mesmo de quinze em quinze. Era no fim da tarde de sexta-feira e no fim de semana que aparecia mais freguesia, entrando-se muito pela noite dentro.
 

@@ -9,7 +9,7 @@ draft: false
 
 01.09.04 | João Manuel Maia Alves
 
-![carlos_bento.jpg]( "carlos_bento.jpg")Carlos Lopes Bento
+![carlos_bento.jpg](foto1.jpeg "carlos_bento.jpg")Carlos Lopes Bento
 
 A Provisão Régia de 1 de Abril de 1819 concedeu aos fabricantes de Mação que se dedicavam à fabricação de lãs, preparação de carnes de porco fumadas e curtimenta e à preparação de cordovões, lanzinhas e carneiras o privilégio de terem um barco ou bote para fazer carreira de Mação para Lisboa e outros portos do Tejo, a sair do porto de Cascalhos (Mouriscas).  
   
