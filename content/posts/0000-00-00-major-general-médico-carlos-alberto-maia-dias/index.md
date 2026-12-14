@@ -1,7 +1,9 @@
 ---
 title: "Major-general médico Carlos Alberto Maia Dias"
-original: "https://motg.blogs.sapo.pt/55251__f86ec1d3.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/55251__f86ec1d3.html](https://motg.blogs.sapo.pt/55251__f86ec1d3.html)*
 
 ## [Major-general médico Carlos Alberto Maia Dias](https://motg.blogs.sapo.pt/55251.html)
 

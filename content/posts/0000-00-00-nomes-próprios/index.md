@@ -1,7 +1,9 @@
 ---
 title: "Nomes próprios"
-original: "https://motg.blogs.sapo.pt/29752__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/29752__9bc21e2c.html](https://motg.blogs.sapo.pt/29752__9bc21e2c.html)*
 
 ## [Nomes próprios](https://motg.blogs.sapo.pt/29752.html)
 

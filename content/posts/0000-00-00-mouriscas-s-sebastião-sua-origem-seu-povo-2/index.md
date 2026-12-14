@@ -1,7 +1,9 @@
 ---
 title: "Mouriscas (S. Sebastião) - Sua origem, seu povo (2)"
-original: "https://motg.blogs.sapo.pt/46893__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/46893__9bc21e2c.html](https://motg.blogs.sapo.pt/46893__9bc21e2c.html)*
 
 ## [Mouriscas (S. Sebastião) - Sua origem, seu povo (2)](https://motg.blogs.sapo.pt/46893.html)
 

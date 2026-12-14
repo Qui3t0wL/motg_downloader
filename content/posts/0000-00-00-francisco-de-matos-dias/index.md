@@ -1,7 +1,9 @@
 ---
 title: "FRANCISCO DE MATOS DIAS"
-original: "https://motg.blogs.sapo.pt/57738__fad8ed5e.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/57738__fad8ed5e.html](https://motg.blogs.sapo.pt/57738__fad8ed5e.html)*
 
 ## [FRANCISCO DE MATOS DIAS](https://motg.blogs.sapo.pt/57738.html)
 

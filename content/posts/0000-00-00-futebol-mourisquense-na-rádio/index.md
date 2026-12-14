@@ -1,7 +1,9 @@
 ---
 title: "Futebol mourisquense na rádio"
-original: "https://motg.blogs.sapo.pt/31100__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/31100__9bc21e2c.html](https://motg.blogs.sapo.pt/31100__9bc21e2c.html)*
 
 ## [Futebol mourisquense na rádio](https://motg.blogs.sapo.pt/31100.html)
 

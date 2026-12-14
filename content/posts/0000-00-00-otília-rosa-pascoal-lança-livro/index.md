@@ -1,7 +1,9 @@
 ---
 title: "Otília Rosa Pascoal lança livro"
-original: "https://motg.blogs.sapo.pt/39455__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/39455__9bc21e2c.html](https://motg.blogs.sapo.pt/39455__9bc21e2c.html)*
 
 ## [Otília Rosa Pascoal lança livro](https://motg.blogs.sapo.pt/39455.html)
 

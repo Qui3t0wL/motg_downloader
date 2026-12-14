@@ -1,7 +1,9 @@
 ---
 title: "Historial da Banda Filarmónica Mourisquense"
-original: "https://motg.blogs.sapo.pt/8194__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/8194__9bc21e2c.html](https://motg.blogs.sapo.pt/8194__9bc21e2c.html)*
 
 ## [Historial da Banda Filarmónica Mourisquense](https://motg.blogs.sapo.pt/8194.html)
 

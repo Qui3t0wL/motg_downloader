@@ -1,7 +1,9 @@
 ---
 title: "Regina Louro"
-original: "https://motg.blogs.sapo.pt/35679__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/35679__9bc21e2c.html](https://motg.blogs.sapo.pt/35679__9bc21e2c.html)*
 
 ## [Regina Louro](https://motg.blogs.sapo.pt/35679.html)
 

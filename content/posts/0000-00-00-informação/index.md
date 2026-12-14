@@ -1,7 +1,9 @@
 ---
 title: "Informação"
-original: "https://motg.blogs.sapo.pt/8800__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/8800__9bc21e2c.html](https://motg.blogs.sapo.pt/8800__9bc21e2c.html)*
 
 ## [Informação](https://motg.blogs.sapo.pt/8800.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Prof. Manuel Marques Esparteiro"
-original: "https://motg.blogs.sapo.pt/32504__8897b956.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/32504__8897b956.html](https://motg.blogs.sapo.pt/32504__8897b956.html)*
 
 ## [Prof. Manuel Marques Esparteiro](https://motg.blogs.sapo.pt/32504.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Prof. Fernando Roldão Dias Agudo"
-original: "https://motg.blogs.sapo.pt/18778__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/18778__9bc21e2c.html](https://motg.blogs.sapo.pt/18778__9bc21e2c.html)*
 
 ## [Prof. Fernando Roldão Dias Agudo](https://motg.blogs.sapo.pt/18778.html)
 

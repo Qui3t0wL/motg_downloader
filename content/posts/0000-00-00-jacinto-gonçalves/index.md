@@ -1,7 +1,9 @@
 ---
 title: "Jacinto Gonçalves"
-original: "https://motg.blogs.sapo.pt/47692__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/47692__9bc21e2c.html](https://motg.blogs.sapo.pt/47692__9bc21e2c.html)*
 
 ## [Jacinto Gonçalves](https://motg.blogs.sapo.pt/47692.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Padre Severino Ferreira SantAnna"
-original: "https://motg.blogs.sapo.pt/23714__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/23714__9bc21e2c.html](https://motg.blogs.sapo.pt/23714__9bc21e2c.html)*
 
 ## [Padre Severino Ferreira SantAnna](https://motg.blogs.sapo.pt/23714.html)
 

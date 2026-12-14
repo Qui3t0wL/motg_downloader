@@ -1,7 +1,9 @@
 ---
 title: "Pedido"
-original: "https://motg.blogs.sapo.pt/50904__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/50904__9bc21e2c.html](https://motg.blogs.sapo.pt/50904__9bc21e2c.html)*
 
 ## [Pedido](https://motg.blogs.sapo.pt/50904.html)
 

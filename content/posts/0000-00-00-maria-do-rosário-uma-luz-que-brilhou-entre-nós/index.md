@@ -1,7 +1,9 @@
 ---
 title: "Maria do Rosário, Uma Luz que Brilhou entre Nós"
-original: "https://motg.blogs.sapo.pt/42705__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/42705__9bc21e2c.html](https://motg.blogs.sapo.pt/42705__9bc21e2c.html)*
 
 ## [Maria do Rosário, Uma Luz que Brilhou entre Nós](https://motg.blogs.sapo.pt/42705.html)
 

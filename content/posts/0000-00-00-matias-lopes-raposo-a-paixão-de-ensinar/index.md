@@ -1,7 +1,9 @@
 ---
 title: "Matias Lopes Raposo - a paixão de ensinar"
-original: "https://motg.blogs.sapo.pt/53973__efaa5bcd.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/53973__efaa5bcd.html](https://motg.blogs.sapo.pt/53973__efaa5bcd.html)*
 
 ## [Matias Lopes Raposo - a paixão de ensinar](https://motg.blogs.sapo.pt/53973.html)
 

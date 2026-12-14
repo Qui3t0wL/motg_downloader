@@ -1,7 +1,9 @@
 ---
 title: "Mouriscas - Fragmentos para a sua história"
-original: "https://motg.blogs.sapo.pt/47566__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/47566__9bc21e2c.html](https://motg.blogs.sapo.pt/47566__9bc21e2c.html)*
 
 ## [Mouriscas - Fragmentos para a sua história](https://motg.blogs.sapo.pt/47566.html)
 

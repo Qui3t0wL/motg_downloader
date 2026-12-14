@@ -1,7 +1,9 @@
 ---
 title: "Pavoroso incêndio contado em verso"
-original: "https://motg.blogs.sapo.pt/7375__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/7375__9bc21e2c.html](https://motg.blogs.sapo.pt/7375__9bc21e2c.html)*
 
 ## [Pavoroso incêndio contado em verso](https://motg.blogs.sapo.pt/7375.html)
 

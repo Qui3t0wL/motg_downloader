@@ -1,7 +1,9 @@
 ---
 title: "Notícia de 1901"
-original: "https://motg.blogs.sapo.pt/54596__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/54596__9bc21e2c.html](https://motg.blogs.sapo.pt/54596__9bc21e2c.html)*
 
 ## [Notícia de 1901](https://motg.blogs.sapo.pt/54596.html)
 

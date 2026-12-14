@@ -1,7 +1,9 @@
 ---
 title: "Lápide na sede da banda"
-original: "https://motg.blogs.sapo.pt/9405__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/9405__9bc21e2c.html](https://motg.blogs.sapo.pt/9405__9bc21e2c.html)*
 
 ## [Lápide na sede da banda](https://motg.blogs.sapo.pt/9405.html)
 

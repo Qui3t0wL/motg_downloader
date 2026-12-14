@@ -1,7 +1,9 @@
 ---
 title: "Impressões dum livro"
-original: "https://motg.blogs.sapo.pt/39903__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/39903__9bc21e2c.html](https://motg.blogs.sapo.pt/39903__9bc21e2c.html)*
 
 ## [Impressões dum livro](https://motg.blogs.sapo.pt/39903.html)
 

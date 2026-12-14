@@ -1,7 +1,9 @@
 ---
 title: "Simão Gonçalves Pedro (2)"
-original: "https://motg.blogs.sapo.pt/41183__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/41183__9bc21e2c.html](https://motg.blogs.sapo.pt/41183__9bc21e2c.html)*
 
 ## [Simão Gonçalves Pedro (2)](https://motg.blogs.sapo.pt/41183.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "João Manuel Grossinho Sebastião (2)"
-original: "https://motg.blogs.sapo.pt/40241__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/40241__9bc21e2c.html](https://motg.blogs.sapo.pt/40241__9bc21e2c.html)*
 
 ## [João Manuel Grossinho Sebastião (2)](https://motg.blogs.sapo.pt/40241.html)
 

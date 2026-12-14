@@ -1,7 +1,9 @@
 ---
 title: "Paulo Lourenço – trabalho, mérito e sucesso (cont.)"
-original: "https://motg.blogs.sapo.pt/index__0993e932.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/index__0993e932.html](https://motg.blogs.sapo.pt/index__0993e932.html)*
 
 ## [Paulo Lourenço – trabalho, mérito e sucesso (cont.)](https://motg.blogs.sapo.pt/55697.html)
 

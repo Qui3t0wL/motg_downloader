@@ -1,7 +1,9 @@
 ---
 title: "Relatos de futebol"
-original: "https://motg.blogs.sapo.pt/13920__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/13920__9bc21e2c.html](https://motg.blogs.sapo.pt/13920__9bc21e2c.html)*
 
 ## [Relatos de futebol](https://motg.blogs.sapo.pt/13920.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "MOURISCAS - UM RETRATO BREVE"
-original: "https://motg.blogs.sapo.pt/mouriscas-um-retrato-breve-58692__8aab5686.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/mouriscas-um-retrato-breve-58692__8aab5686.html](https://motg.blogs.sapo.pt/mouriscas-um-retrato-breve-58692__8aab5686.html)*
 
 ## [MOURISCAS - UM RETRATO BREVE](https://motg.blogs.sapo.pt/mouriscas-um-retrato-breve-58692)
 

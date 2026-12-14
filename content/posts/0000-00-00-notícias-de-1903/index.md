@@ -1,7 +1,9 @@
 ---
 title: "Notícias de 1903"
-original: "https://motg.blogs.sapo.pt/38549__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/38549__9bc21e2c.html](https://motg.blogs.sapo.pt/38549__9bc21e2c.html)*
 
 ## [Notícias de 1903](https://motg.blogs.sapo.pt/38549.html)
 

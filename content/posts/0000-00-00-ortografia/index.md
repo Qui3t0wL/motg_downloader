@@ -1,7 +1,9 @@
 ---
 title: "Ortografia"
-original: "https://motg.blogs.sapo.pt/50236__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/50236__9bc21e2c.html](https://motg.blogs.sapo.pt/50236__9bc21e2c.html)*
 
 ## [Ortografia](https://motg.blogs.sapo.pt/50236.html)
 

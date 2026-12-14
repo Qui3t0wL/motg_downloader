@@ -1,7 +1,9 @@
 ---
 title: "Manuel Raposeiro"
-original: "https://motg.blogs.sapo.pt/13059__a87c1fb1.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/13059__a87c1fb1.html](https://motg.blogs.sapo.pt/13059__a87c1fb1.html)*
 
 ## [Manuel Raposeiro](https://motg.blogs.sapo.pt/13059.html)
 

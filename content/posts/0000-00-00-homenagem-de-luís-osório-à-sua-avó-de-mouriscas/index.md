@@ -1,7 +1,9 @@
 ---
 title: "HOMENAGEM DE LUÍS OSÓRIO À SUA AVÓ DE MOURISCAS"
-original: "https://motg.blogs.sapo.pt/luis-osorio-nasceu-em-1971-em-lisboa-60849__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/luis-osorio-nasceu-em-1971-em-lisboa-60849__9bc21e2c.html](https://motg.blogs.sapo.pt/luis-osorio-nasceu-em-1971-em-lisboa-60849__9bc21e2c.html)*
 
 ## [HOMENAGEM DE LUÍS OSÓRIO À SUA AVÓ DE MOURISCAS](https://motg.blogs.sapo.pt/luis-osorio-nasceu-em-1971-em-lisboa-60849)
 

@@ -1,7 +1,9 @@
 ---
 title: "Mau tempo em Macau (4)"
-original: "https://motg.blogs.sapo.pt/30728__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/30728__9bc21e2c.html](https://motg.blogs.sapo.pt/30728__9bc21e2c.html)*
 
 ## [Mau tempo em Macau (4)](https://motg.blogs.sapo.pt/30728.html)
 

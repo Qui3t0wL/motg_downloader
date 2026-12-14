@@ -1,7 +1,9 @@
 ---
 title: "Registos insólitos"
-original: "https://motg.blogs.sapo.pt/17435__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/17435__9bc21e2c.html](https://motg.blogs.sapo.pt/17435__9bc21e2c.html)*
 
 ## [Registos insólitos](https://motg.blogs.sapo.pt/17435.html)
 

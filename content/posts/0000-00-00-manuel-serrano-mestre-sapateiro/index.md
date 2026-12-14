@@ -1,7 +1,9 @@
 ---
 title: "Manuel Serrano - mestre sapateiro"
-original: "https://motg.blogs.sapo.pt/53486__26936e28.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/53486__26936e28.html](https://motg.blogs.sapo.pt/53486__26936e28.html)*
 
 ## [Manuel Serrano - mestre sapateiro](https://motg.blogs.sapo.pt/53486.html)
 

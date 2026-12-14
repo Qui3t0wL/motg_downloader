@@ -1,7 +1,9 @@
 ---
 title: "João Dias Agudo, educador e cooperativista"
-original: "https://motg.blogs.sapo.pt/40602__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/40602__9bc21e2c.html](https://motg.blogs.sapo.pt/40602__9bc21e2c.html)*
 
 ## [João Dias Agudo, educador e cooperativista](https://motg.blogs.sapo.pt/40602.html)
 

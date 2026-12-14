@@ -1,7 +1,9 @@
 ---
 title: "Memórias dum regedor"
-original: "https://motg.blogs.sapo.pt/42918__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/42918__9bc21e2c.html](https://motg.blogs.sapo.pt/42918__9bc21e2c.html)*
 
 ## [Memórias dum regedor](https://motg.blogs.sapo.pt/42918.html)
 

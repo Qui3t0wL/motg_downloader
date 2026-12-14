@@ -1,7 +1,9 @@
 ---
 title: "Jesuvino Ferro"
-original: "https://motg.blogs.sapo.pt/37236__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/37236__9bc21e2c.html](https://motg.blogs.sapo.pt/37236__9bc21e2c.html)*
 
 ## [Jesuvino Ferro](https://motg.blogs.sapo.pt/37236.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Mouriscas em meados do século XX (1)"
-original: "https://motg.blogs.sapo.pt/3591__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/3591__9bc21e2c.html](https://motg.blogs.sapo.pt/3591__9bc21e2c.html)*
 
 ## [Mouriscas em meados do século XX (1)](https://motg.blogs.sapo.pt/3591.html)
 

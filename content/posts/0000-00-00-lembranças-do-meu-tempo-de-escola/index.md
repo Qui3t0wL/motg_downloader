@@ -1,7 +1,9 @@
 ---
 title: "Lembranças do meu tempo de escola"
-original: "https://motg.blogs.sapo.pt/28449__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/28449__9bc21e2c.html](https://motg.blogs.sapo.pt/28449__9bc21e2c.html)*
 
 ## [Lembranças do meu tempo de escola](https://motg.blogs.sapo.pt/28449.html)
 

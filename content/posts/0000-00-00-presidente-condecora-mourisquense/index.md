@@ -1,7 +1,9 @@
 ---
 title: "Presidente condecora mourisquense"
-original: "https://motg.blogs.sapo.pt/36990__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/36990__9bc21e2c.html](https://motg.blogs.sapo.pt/36990__9bc21e2c.html)*
 
 ## [Presidente condecora mourisquense](https://motg.blogs.sapo.pt/36990.html)
 

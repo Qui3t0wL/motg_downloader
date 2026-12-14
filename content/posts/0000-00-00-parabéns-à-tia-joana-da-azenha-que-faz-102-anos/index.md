@@ -1,7 +1,9 @@
 ---
 title: "Parabéns à Tia Joana da Azenha que faz 102 anos"
-original: "https://motg.blogs.sapo.pt/27425__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/27425__9bc21e2c.html](https://motg.blogs.sapo.pt/27425__9bc21e2c.html)*
 
 ## [Parabéns à Tia Joana da Azenha que faz 102 anos](https://motg.blogs.sapo.pt/27425.html)
 

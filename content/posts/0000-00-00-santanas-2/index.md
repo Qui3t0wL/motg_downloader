@@ -1,7 +1,9 @@
 ---
 title: "Santanas (2)"
-original: "https://motg.blogs.sapo.pt/4113__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/4113__9bc21e2c.html](https://motg.blogs.sapo.pt/4113__9bc21e2c.html)*
 
 ## [Santanas (2)](https://motg.blogs.sapo.pt/4113.html)
 

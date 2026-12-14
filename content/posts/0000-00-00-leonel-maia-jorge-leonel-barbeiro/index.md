@@ -1,7 +1,9 @@
 ---
 title: "Leonel Maia Jorge (Leonel Barbeiro)"
-original: "https://motg.blogs.sapo.pt/49851__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/49851__9bc21e2c.html](https://motg.blogs.sapo.pt/49851__9bc21e2c.html)*
 
 ## [Leonel Maia Jorge (Leonel Barbeiro)](https://motg.blogs.sapo.pt/49851.html)
 

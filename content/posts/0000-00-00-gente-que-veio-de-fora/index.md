@@ -1,7 +1,9 @@
 ---
 title: "Gente que veio de fora"
-original: "https://motg.blogs.sapo.pt/16912__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/16912__9bc21e2c.html](https://motg.blogs.sapo.pt/16912__9bc21e2c.html)*
 
 ## [Gente que veio de fora](https://motg.blogs.sapo.pt/16912.html)
 

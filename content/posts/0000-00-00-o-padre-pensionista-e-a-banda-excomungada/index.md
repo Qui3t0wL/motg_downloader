@@ -1,7 +1,9 @@
 ---
 title: "O padre-pensionista e a banda excomungada"
-original: "https://motg.blogs.sapo.pt/33256__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/33256__9bc21e2c.html](https://motg.blogs.sapo.pt/33256__9bc21e2c.html)*
 
 ## [O padre-pensionista e a banda excomungada](https://motg.blogs.sapo.pt/33256.html)
 

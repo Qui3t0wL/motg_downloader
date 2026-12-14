@@ -1,7 +1,9 @@
 ---
 title: "Mouriscas e o azeite (2)"
-original: "https://motg.blogs.sapo.pt/27755__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/27755__9bc21e2c.html](https://motg.blogs.sapo.pt/27755__9bc21e2c.html)*
 
 ## [Mouriscas e o azeite (2)](https://motg.blogs.sapo.pt/27755.html)
 

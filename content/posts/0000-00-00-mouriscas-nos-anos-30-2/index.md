@@ -1,7 +1,9 @@
 ---
 title: "Mouriscas nos anos 30 (2)"
-original: "https://motg.blogs.sapo.pt/6222__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/6222__9bc21e2c.html](https://motg.blogs.sapo.pt/6222__9bc21e2c.html)*
 
 ## [Mouriscas nos anos 30 (2)](https://motg.blogs.sapo.pt/6222.html)
 

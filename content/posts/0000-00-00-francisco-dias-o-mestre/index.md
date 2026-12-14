@@ -1,7 +1,9 @@
 ---
 title: "Francisco Dias - o Mestre"
-original: "https://motg.blogs.sapo.pt/46016__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/46016__9bc21e2c.html](https://motg.blogs.sapo.pt/46016__9bc21e2c.html)*
 
 ## [Francisco Dias - o Mestre](https://motg.blogs.sapo.pt/46016.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Morte do Almirante Esparteiro"
-original: "https://motg.blogs.sapo.pt/26914__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/26914__9bc21e2c.html](https://motg.blogs.sapo.pt/26914__9bc21e2c.html)*
 
 ## [Morte do Almirante Esparteiro](https://motg.blogs.sapo.pt/26914.html)
 

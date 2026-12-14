@@ -1,7 +1,9 @@
 ---
 title: "Israel de Matos Dias  Esforço, dedicação e mérito"
-original: "https://motg.blogs.sapo.pt/44357__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/44357__9bc21e2c.html](https://motg.blogs.sapo.pt/44357__9bc21e2c.html)*
 
 ## [Israel de Matos Dias  Esforço, dedicação e mérito](https://motg.blogs.sapo.pt/44357.html)
 

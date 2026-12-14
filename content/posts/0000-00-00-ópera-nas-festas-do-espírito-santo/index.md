@@ -1,7 +1,9 @@
 ---
 title: "Ópera nas festas do Espírito Santo"
-original: "https://motg.blogs.sapo.pt/54150__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/54150__9bc21e2c.html](https://motg.blogs.sapo.pt/54150__9bc21e2c.html)*
 
 ## [Ópera nas festas do Espírito Santo](https://motg.blogs.sapo.pt/54150.html)
 

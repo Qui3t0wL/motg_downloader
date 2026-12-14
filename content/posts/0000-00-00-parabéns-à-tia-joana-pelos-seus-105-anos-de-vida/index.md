@@ -1,7 +1,9 @@
 ---
 title: "Parabéns à Tia Joana pelos seus 105 anos de vida"
-original: "https://motg.blogs.sapo.pt/44941__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/44941__9bc21e2c.html](https://motg.blogs.sapo.pt/44941__9bc21e2c.html)*
 
 ## [Parabéns à Tia Joana pelos seus 105 anos de vida](https://motg.blogs.sapo.pt/44941.html)
 

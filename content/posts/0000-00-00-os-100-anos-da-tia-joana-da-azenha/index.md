@@ -1,7 +1,9 @@
 ---
 title: "Os 100 anos da 'Tia Joana da Azenha'"
-original: "https://motg.blogs.sapo.pt/981__301ba557.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/981__301ba557.html](https://motg.blogs.sapo.pt/981__301ba557.html)*
 
 ## [Os 100 anos da "Tia Joana da Azenha"](https://motg.blogs.sapo.pt/981.html)
 
