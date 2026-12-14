@@ -4,7 +4,7 @@ services:
     container_name: blog_pessoal
     restart: unless-stopped
     ports:
-      - "8080:80"          # no NPM: Forward Hostname/IP = IP do servidor, porta 8080
+      - "8008:80"          # no NPM: Forward Hostname/IP = IP do servidor, porta 8080
     # --- Alternativa: se o NPM corre em Docker, partilha com ele a rede ---
     # (descomenta as linhas abaixo e troca "npm_default" pelo nome real da rede do teu
     #  NPM, ver com:  docker network ls ; depois podes apagar o bloco "ports" acima
