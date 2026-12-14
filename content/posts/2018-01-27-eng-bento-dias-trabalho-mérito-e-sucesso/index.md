@@ -1,8 +1,10 @@
 ---
 title: "Eng. Bento Dias - Trabalho, mérito e sucesso"
 date: 2018-01-27
-original: "https://motg.blogs.sapo.pt/2018/01/27/"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/2018/01/27/](https://motg.blogs.sapo.pt/2018/01/27/)*
 
 ## [Eng. Bento Dias - Trabalho, mérito e sucesso](https://motg.blogs.sapo.pt/eng-bento-dias-trabalho-merito-e-57210)
 

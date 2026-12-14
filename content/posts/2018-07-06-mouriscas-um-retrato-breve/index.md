@@ -1,8 +1,10 @@
 ---
 title: "MOURISCAS - UM RETRATO BREVE"
 date: 2018-07-06
-original: "https://motg.blogs.sapo.pt/2018/07/06/"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/2018/07/06/](https://motg.blogs.sapo.pt/2018/07/06/)*
 
 ## [MOURISCAS - UM RETRATO BREVE](https://motg.blogs.sapo.pt/mouriscas-um-retrato-breve-57354)
 

@@ -1,7 +1,9 @@
 ---
 title: "Zé Valente"
-original: "https://motg.blogs.sapo.pt/5352__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/5352__9bc21e2c.html](https://motg.blogs.sapo.pt/5352__9bc21e2c.html)*
 
 ## [Zé Valente](https://motg.blogs.sapo.pt/5352.html)
 

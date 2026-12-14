@@ -1,7 +1,9 @@
 ---
 title: "Visita das velhas glórias do Benfica"
-original: "https://motg.blogs.sapo.pt/7529__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/7529__9bc21e2c.html](https://motg.blogs.sapo.pt/7529__9bc21e2c.html)*
 
 ## [Visita das velhas glórias do Benfica](https://motg.blogs.sapo.pt/7529.html)
 

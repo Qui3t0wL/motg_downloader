@@ -1,8 +1,10 @@
 ---
 title: "MOURISCAS - TERRAS E GENTES"
 date: 2012-10-17
-original: "https://motg.blogs.sapo.pt/2012/10/17/"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/2012/10/17/](https://motg.blogs.sapo.pt/2012/10/17/)*
 
 # [MOURISCAS - TERRAS E GENTES](http://motg.blogs.sapo.pt)
 

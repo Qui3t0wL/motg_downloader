@@ -1,7 +1,9 @@
 ---
 title: "Toa? ... Nã toa!"
-original: "https://motg.blogs.sapo.pt/42361__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/42361__9bc21e2c.html](https://motg.blogs.sapo.pt/42361__9bc21e2c.html)*
 
 ## [Toa? ... Nã toa!](https://motg.blogs.sapo.pt/42361.html)
 

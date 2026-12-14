@@ -1,7 +1,9 @@
 ---
 title: "Transportes por volta de 1950"
-original: "https://motg.blogs.sapo.pt/14558__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/14558__9bc21e2c.html](https://motg.blogs.sapo.pt/14558__9bc21e2c.html)*
 
 ## [Transportes por volta de 1950](https://motg.blogs.sapo.pt/14558.html)
 

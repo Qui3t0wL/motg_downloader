@@ -1,7 +1,9 @@
 ---
 title: "Versos dum poeta mourisquense"
-original: "https://motg.blogs.sapo.pt/6570__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/6570__9bc21e2c.html](https://motg.blogs.sapo.pt/6570__9bc21e2c.html)*
 
 ## [Versos dum poeta mourisquense](https://motg.blogs.sapo.pt/6570.html)
 

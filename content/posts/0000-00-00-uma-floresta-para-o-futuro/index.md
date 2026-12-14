@@ -1,7 +1,9 @@
 ---
 title: "Uma floresta para o futuro"
-original: "https://motg.blogs.sapo.pt/38761__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/38761__9bc21e2c.html](https://motg.blogs.sapo.pt/38761__9bc21e2c.html)*
 
 ## [Uma floresta para o futuro](https://motg.blogs.sapo.pt/38761.html)
 

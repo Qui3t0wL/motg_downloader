@@ -1,8 +1,10 @@
 ---
 title: "MOURISCAS - TERRAS E GENTES"
 date: 2016-05-06
-original: "https://motg.blogs.sapo.pt/2016/05/06/"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/2016/05/06/](https://motg.blogs.sapo.pt/2016/05/06/)*
 
 # [MOURISCAS - TERRAS E GENTES](http://motg.blogs.sapo.pt)
 

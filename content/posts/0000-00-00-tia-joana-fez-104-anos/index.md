@@ -1,7 +1,9 @@
 ---
 title: "Tia Joana fez 104 anos"
-original: "https://motg.blogs.sapo.pt/41581__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/41581__9bc21e2c.html](https://motg.blogs.sapo.pt/41581__9bc21e2c.html)*
 
 ## [Tia Joana fez 104 anos](https://motg.blogs.sapo.pt/41581.html)
 

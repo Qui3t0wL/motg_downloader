@@ -1,7 +1,9 @@
 ---
 title: "Versos de Maria Neffe"
-original: "https://motg.blogs.sapo.pt/8165__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/8165__9bc21e2c.html](https://motg.blogs.sapo.pt/8165__9bc21e2c.html)*
 
 ## [Versos de Maria Neffe](https://motg.blogs.sapo.pt/8165.html)
 
