@@ -15,7 +15,7 @@ Aquando da morte, ocorrida em 10 de março do corrente ano, do ilustre mourisque
 
  
 
-![mg.jpg]()
+![mg.jpg](foto1.jpg)
 
  
 
@@ -45,7 +45,7 @@ Decorrido meio ano sobre o falecimento do juiz conselheiro Maia Gonçalves, reso
 
  
 
-![mg-1.jpg]()
+![mg-1.jpg](foto2.jpg)
 
  
 

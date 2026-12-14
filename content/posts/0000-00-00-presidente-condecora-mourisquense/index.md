@@ -11,7 +11,7 @@ draft: false
 
 No passado dia 10 de Junho o Presidente da República condecorou em Setúbal personalidades marcantes da vida nacional. Oportuno é, por isso, recordar a vinda a Abrantes, em 1980, do presidente de então, General Ramalho Eanes, acompanhado da Dr.ª Manuela Eanes, a fim de condecorar o Dr. Manuel Santana Maia, um médico mourisquense que dedicou várias décadas da sua vida aos seus doentes.
 
-![M_Santana_Maia.jpg]()Dr. Manuel Agostinho Santana Maia, benemérito médico mourisquense
+![M_Santana_Maia.jpg](foto1.jpg)Dr. Manuel Agostinho Santana Maia, benemérito médico mourisquense
 
 Baseia-se este artigo no* Notícias de Abrantes* de 23 de Setembro de 1980.
 

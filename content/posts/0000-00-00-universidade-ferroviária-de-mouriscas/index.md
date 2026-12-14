@@ -27,7 +27,7 @@ O mourisquense Matias Lopes Raposo, nascido nos Engarnais Cimeiros em 1891, que 
 
 A atividade atingiu grandes proporções e o Prof Raposo, que também estava encarregado do Registo Civil e tinha de dar as suas aulas de professor do ensino primário, teve de dividir tarefas com a esposa, D. Maria Amélia Moreira, natural de Vila Fernando, perto de Elvas, a filha, D. Cremilde e o genro, Dr. João Santana Maia, médico.
 
-![prof_raposo_e_familia.jpg]()Prof. Raposo, D. Cremilde, Dr. Santana Maia e D. Maria Amélia
+![prof_raposo_e_familia.jpg](foto1.jpg)Prof. Raposo, D. Cremilde, Dr. Santana Maia e D. Maria Amélia
 
 O Dr. Santana Maia, nascido no Casal da Figueira em 1906, tinha escolhido a sua terra natal para exercer a sua profissão de médico, rejeitando convites para continuar em Coimbra e para exercer em Abrantes. Algumas pessoas ainda se lembram de ele percorrer toda a freguesia montado numa égua para visitar doentes. Antes de cursar Medicina frequentou outros cursos, os quais lhe deram conhecimentos de Física e Matemática e o habitaram a dar explicações dessas matérias enquanto estudante, mas nunca pensou em ensinar depois de se formar em Medicina. O seu casamento com a jovem Cremilde, filha do Prof. Raposo, que estava assoberbado com trabalho, mudou as suas intenções e o Dr. Santana Maia passou a colaborar com o sogro, dando aulas de Matemática, para as quais estava bem preparado. O Prof. Raposo continuou com a disciplina de Geografia ao passo que a D. Maria Amélia e a D. Cremilde se ocupavam do Português.
 

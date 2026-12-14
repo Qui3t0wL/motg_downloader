@@ -9,7 +9,7 @@ draft: false
 
 14.09.12 | João Manuel Maia Alves
 
-[![]()](http://fotos.sapo.pt/santric/fotos/?uid=IeCNTnfQSIF7FuwsCITQ)
+![](foto1.jpeg)
 
 O mourisquense Paulo Lourenço foi recentemente nomeado secretário-geral da Federação Portuguesa de Futebol. Trata-se dum cargo importante e que confere uma certa notoriedade. Vamos ver quem é Paulo Lourenço e o que tem feito.
 
