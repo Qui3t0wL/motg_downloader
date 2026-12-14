@@ -1,7 +1,9 @@
 ---
 title: "Chuva de estrelas nas festas do Espírito Santo"
-original: "https://motg.blogs.sapo.pt/54457__00e34bce.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/54457__00e34bce.html](https://motg.blogs.sapo.pt/54457__00e34bce.html)*
 
 ## [Chuva de estrelas nas festas do Espírito Santo](https://motg.blogs.sapo.pt/54457.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Crónicas do Tejo (1)"
-original: "https://motg.blogs.sapo.pt/9611__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/9611__9bc21e2c.html](https://motg.blogs.sapo.pt/9611__9bc21e2c.html)*
 
 ## [Crónicas do Tejo (1)](https://motg.blogs.sapo.pt/9611.html)
 

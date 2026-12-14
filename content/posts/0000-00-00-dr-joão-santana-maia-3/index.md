@@ -1,7 +1,9 @@
 ---
 title: "Dr. João Santana Maia (3)"
-original: "https://motg.blogs.sapo.pt/25307__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/25307__9bc21e2c.html](https://motg.blogs.sapo.pt/25307__9bc21e2c.html)*
 
 ## [Dr. João Santana Maia (3)](https://motg.blogs.sapo.pt/25307.html)
 

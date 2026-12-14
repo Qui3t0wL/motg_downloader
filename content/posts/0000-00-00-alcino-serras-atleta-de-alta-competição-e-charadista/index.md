@@ -1,7 +1,9 @@
 ---
 title: "Alcino Serras -  atleta de alta competição e charadista"
-original: "https://motg.blogs.sapo.pt/alcino-serras-atleta-de-alta-56273__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/alcino-serras-atleta-de-alta-56273__9bc21e2c.html](https://motg.blogs.sapo.pt/alcino-serras-atleta-de-alta-56273__9bc21e2c.html)*
 
 ## [Alcino Serras - atleta de alta competição e charadista](https://motg.blogs.sapo.pt/alcino-serras-atleta-de-alta-56273)
 

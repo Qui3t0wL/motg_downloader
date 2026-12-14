@@ -1,7 +1,9 @@
 ---
 title: "António Alves Bento (2)"
-original: "https://motg.blogs.sapo.pt/49275__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/49275__9bc21e2c.html](https://motg.blogs.sapo.pt/49275__9bc21e2c.html)*
 
 ## [António Alves Bento (2)](https://motg.blogs.sapo.pt/49275.html)
 

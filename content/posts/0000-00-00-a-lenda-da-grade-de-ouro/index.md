@@ -1,7 +1,9 @@
 ---
 title: "A lenda da Grade de Ouro"
-original: "https://motg.blogs.sapo.pt/34794__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/34794__9bc21e2c.html](https://motg.blogs.sapo.pt/34794__9bc21e2c.html)*
 
 ## [A lenda da Grade de Ouro](https://motg.blogs.sapo.pt/34794.html)
 

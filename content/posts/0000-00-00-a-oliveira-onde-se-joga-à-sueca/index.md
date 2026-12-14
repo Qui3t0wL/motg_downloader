@@ -1,7 +1,9 @@
 ---
 title: "A oliveira onde se joga à sueca"
-original: "https://motg.blogs.sapo.pt/16347__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/16347__9bc21e2c.html](https://motg.blogs.sapo.pt/16347__9bc21e2c.html)*
 
 ## [A oliveira onde se joga à sueca](https://motg.blogs.sapo.pt/16347.html)
 

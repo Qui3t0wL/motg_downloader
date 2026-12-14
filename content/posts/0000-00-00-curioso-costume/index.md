@@ -1,7 +1,9 @@
 ---
 title: "Curioso costume"
-original: "https://motg.blogs.sapo.pt/54946__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/54946__9bc21e2c.html](https://motg.blogs.sapo.pt/54946__9bc21e2c.html)*
 
 ## [Curioso costume](https://motg.blogs.sapo.pt/54946.html)
 

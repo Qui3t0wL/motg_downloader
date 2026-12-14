@@ -1,7 +1,9 @@
 ---
 title: "Associações de Mouriscas"
-original: "https://motg.blogs.sapo.pt/50011__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/50011__9bc21e2c.html](https://motg.blogs.sapo.pt/50011__9bc21e2c.html)*
 
 ## [Associações de Mouriscas](https://motg.blogs.sapo.pt/50011.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Comício republicano em Mouriscas"
-original: "https://motg.blogs.sapo.pt/28201__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/28201__9bc21e2c.html](https://motg.blogs.sapo.pt/28201__9bc21e2c.html)*
 
 ## [Comício republicano em Mouriscas](https://motg.blogs.sapo.pt/28201.html)
 

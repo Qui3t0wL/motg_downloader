@@ -1,7 +1,9 @@
 ---
 title: "Dr. Carlos Alberto Santana Maia homenageado"
-original: "https://motg.blogs.sapo.pt/39405__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/39405__9bc21e2c.html](https://motg.blogs.sapo.pt/39405__9bc21e2c.html)*
 
 ## [Dr. Carlos Alberto Santana Maia homenageado](https://motg.blogs.sapo.pt/39405.html)
 

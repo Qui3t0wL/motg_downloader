@@ -1,7 +1,9 @@
 ---
 title: "Carlos Lopes Bento"
-original: "https://motg.blogs.sapo.pt/12163__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/12163__9bc21e2c.html](https://motg.blogs.sapo.pt/12163__9bc21e2c.html)*
 
 ## [Carlos Lopes Bento](https://motg.blogs.sapo.pt/12163.html)
 

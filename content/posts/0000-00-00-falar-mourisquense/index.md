@@ -1,7 +1,9 @@
 ---
 title: "Falar mourisquense"
-original: "https://motg.blogs.sapo.pt/49118__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/49118__9bc21e2c.html](https://motg.blogs.sapo.pt/49118__9bc21e2c.html)*
 
 ## [Falar mourisquense](https://motg.blogs.sapo.pt/49118.html)
 

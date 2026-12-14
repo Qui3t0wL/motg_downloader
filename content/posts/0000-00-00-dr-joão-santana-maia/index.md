@@ -1,7 +1,9 @@
 ---
 title: "Dr. João Santana Maia"
-original: "https://motg.blogs.sapo.pt/24685__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/24685__9bc21e2c.html](https://motg.blogs.sapo.pt/24685__9bc21e2c.html)*
 
 ## [Dr. João Santana Maia](https://motg.blogs.sapo.pt/24685.html)
 

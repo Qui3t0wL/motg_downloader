@@ -1,7 +1,9 @@
 ---
 title: "Festas de Verão - um pouco de história"
-original: "https://motg.blogs.sapo.pt/34482__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/34482__9bc21e2c.html](https://motg.blogs.sapo.pt/34482__9bc21e2c.html)*
 
 ## [Festas de Verão - um pouco de história](https://motg.blogs.sapo.pt/34482.html)
 

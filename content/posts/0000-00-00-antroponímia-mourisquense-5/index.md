@@ -1,7 +1,9 @@
 ---
 title: "Antroponímia mourisquense (5)"
-original: "https://motg.blogs.sapo.pt/15864__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/15864__9bc21e2c.html](https://motg.blogs.sapo.pt/15864__9bc21e2c.html)*
 
 ## [Antroponímia mourisquense (5)](https://motg.blogs.sapo.pt/15864.html)
 

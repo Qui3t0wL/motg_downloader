@@ -1,7 +1,9 @@
 ---
 title: "Formas de tratamento (3)"
-original: "https://motg.blogs.sapo.pt/17764__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/17764__9bc21e2c.html](https://motg.blogs.sapo.pt/17764__9bc21e2c.html)*
 
 ## [Formas de tratamento (3)](https://motg.blogs.sapo.pt/17764.html)
 

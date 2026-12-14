@@ -1,7 +1,9 @@
 ---
 title: "Festas de verão"
-original: "https://motg.blogs.sapo.pt/53114__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/53114__9bc21e2c.html](https://motg.blogs.sapo.pt/53114__9bc21e2c.html)*
 
 ## [Festas de verão](https://motg.blogs.sapo.pt/53114.html)
 

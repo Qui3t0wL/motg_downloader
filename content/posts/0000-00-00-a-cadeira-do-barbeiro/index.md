@@ -1,7 +1,9 @@
 ---
 title: "A cadeira do barbeiro"
-original: "https://motg.blogs.sapo.pt/12601__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/12601__9bc21e2c.html](https://motg.blogs.sapo.pt/12601__9bc21e2c.html)*
 
 ## [A cadeira do barbeiro](https://motg.blogs.sapo.pt/12601.html)
 

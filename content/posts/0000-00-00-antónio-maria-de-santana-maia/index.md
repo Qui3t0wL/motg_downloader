@@ -1,7 +1,9 @@
 ---
 title: "António Maria de Santana Maia"
-original: "https://motg.blogs.sapo.pt/25363__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/25363__9bc21e2c.html](https://motg.blogs.sapo.pt/25363__9bc21e2c.html)*
 
 ## [António Maria de Santana Maia](https://motg.blogs.sapo.pt/25363.html)
 

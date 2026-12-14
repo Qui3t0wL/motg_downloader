@@ -1,7 +1,9 @@
 ---
 title: "Ceifeiros mourisquenses no Alentejo (4)"
-original: "https://motg.blogs.sapo.pt/11978__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/11978__9bc21e2c.html](https://motg.blogs.sapo.pt/11978__9bc21e2c.html)*
 
 ## [Ceifeiros mourisquenses no Alentejo (4)](https://motg.blogs.sapo.pt/11978.html)
 

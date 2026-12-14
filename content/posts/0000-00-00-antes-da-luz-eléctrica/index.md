@@ -1,7 +1,9 @@
 ---
 title: "Antes da luz eléctrica"
-original: "https://motg.blogs.sapo.pt/15276__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/15276__9bc21e2c.html](https://motg.blogs.sapo.pt/15276__9bc21e2c.html)*
 
 ## [Antes da luz eléctrica](https://motg.blogs.sapo.pt/15276.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Casamentos à moda antiga (3)"
-original: "https://motg.blogs.sapo.pt/casamentos-a-moda-antiga-3-56947__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/casamentos-a-moda-antiga-3-56947__9bc21e2c.html](https://motg.blogs.sapo.pt/casamentos-a-moda-antiga-3-56947__9bc21e2c.html)*
 
 ## [Casamentos à moda antiga (3)](https://motg.blogs.sapo.pt/casamentos-a-moda-antiga-3-56947)
 

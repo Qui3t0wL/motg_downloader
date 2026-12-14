@@ -1,7 +1,9 @@
 ---
 title: "Entrevista com o Dr. João Santana Maia"
-original: "https://motg.blogs.sapo.pt/52020__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/52020__9bc21e2c.html](https://motg.blogs.sapo.pt/52020__9bc21e2c.html)*
 
 ## [Entrevista com o Dr. João Santana Maia](https://motg.blogs.sapo.pt/52020.html)
 

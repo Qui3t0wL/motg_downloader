@@ -1,7 +1,9 @@
 ---
 title: "António Marques Esparteiro, dicionarista mourisquense"
-original: "https://motg.blogs.sapo.pt/1403__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/1403__9bc21e2c.html](https://motg.blogs.sapo.pt/1403__9bc21e2c.html)*
 
 ## [António Marques Esparteiro, dicionarista mourisquense](https://motg.blogs.sapo.pt/1403.html)
 

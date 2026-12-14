@@ -1,7 +1,9 @@
 ---
 title: "Andando pelas Mouriscas"
-original: "https://motg.blogs.sapo.pt/26530__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/26530__9bc21e2c.html](https://motg.blogs.sapo.pt/26530__9bc21e2c.html)*
 
 ## [Andando pelas Mouriscas](https://motg.blogs.sapo.pt/26530.html)
 

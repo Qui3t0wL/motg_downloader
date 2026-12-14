@@ -1,7 +1,9 @@
 ---
 title: "Blogue dedicado a Mouriscas"
-original: "https://motg.blogs.sapo.pt/397__0d36b96b.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/397__0d36b96b.html](https://motg.blogs.sapo.pt/397__0d36b96b.html)*
 
 ## [Blogue dedicado a Mouriscas](https://motg.blogs.sapo.pt/397.html)
 

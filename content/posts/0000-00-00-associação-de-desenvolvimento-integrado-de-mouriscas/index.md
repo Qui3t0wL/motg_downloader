@@ -1,7 +1,9 @@
 ---
 title: "ASSOCIAÇÃO DE DESENVOLVIMENTO INTEGRADO DE MOURISCAS"
-original: "https://motg.blogs.sapo.pt/5475__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/5475__9bc21e2c.html](https://motg.blogs.sapo.pt/5475__9bc21e2c.html)*
 
 ## [ASSOCIAÇÃO DE DESENVOLVIMENTO INTEGRADO DE MOURISCAS](https://motg.blogs.sapo.pt/5475.html)
 

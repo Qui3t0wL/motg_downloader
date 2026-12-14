@@ -1,7 +1,9 @@
 ---
 title: "Fernando Rosa de Matos"
-original: "https://motg.blogs.sapo.pt/34892__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/34892__9bc21e2c.html](https://motg.blogs.sapo.pt/34892__9bc21e2c.html)*
 
 ## [Fernando Rosa de Matos](https://motg.blogs.sapo.pt/34892.html)
 

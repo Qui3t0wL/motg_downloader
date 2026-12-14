@@ -1,7 +1,9 @@
 ---
 title: "Festa de S. Sebastião - memórias"
-original: "https://motg.blogs.sapo.pt/46448__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/46448__9bc21e2c.html](https://motg.blogs.sapo.pt/46448__9bc21e2c.html)*
 
 ## [Festa de S. Sebastião - memórias](https://motg.blogs.sapo.pt/46448.html)
 

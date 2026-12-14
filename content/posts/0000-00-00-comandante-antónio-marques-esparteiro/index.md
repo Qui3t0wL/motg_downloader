@@ -1,7 +1,9 @@
 ---
 title: "Comandante António Marques Esparteiro"
-original: "https://motg.blogs.sapo.pt/36591__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/36591__9bc21e2c.html](https://motg.blogs.sapo.pt/36591__9bc21e2c.html)*
 
 ## [Comandante António Marques Esparteiro](https://motg.blogs.sapo.pt/36591.html)
 

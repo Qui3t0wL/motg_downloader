@@ -1,7 +1,9 @@
 ---
 title: "Cortesias"
-original: "https://motg.blogs.sapo.pt/14646__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/14646__9bc21e2c.html](https://motg.blogs.sapo.pt/14646__9bc21e2c.html)*
 
 ## [Cortesias](https://motg.blogs.sapo.pt/14646.html)
 

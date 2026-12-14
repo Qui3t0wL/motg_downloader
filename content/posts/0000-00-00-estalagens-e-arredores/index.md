@@ -1,7 +1,9 @@
 ---
 title: "Estalagens e arredores"
-original: "https://motg.blogs.sapo.pt/15889__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/15889__9bc21e2c.html](https://motg.blogs.sapo.pt/15889__9bc21e2c.html)*
 
 ## [Estalagens e arredores](https://motg.blogs.sapo.pt/15889.html)
 

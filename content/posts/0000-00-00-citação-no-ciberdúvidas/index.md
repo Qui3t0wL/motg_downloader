@@ -1,7 +1,9 @@
 ---
 title: "Citação no Ciberdúvidas"
-original: "https://motg.blogs.sapo.pt/41885__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/41885__9bc21e2c.html](https://motg.blogs.sapo.pt/41885__9bc21e2c.html)*
 
 ## [Citação no Ciberdúvidas](https://motg.blogs.sapo.pt/41885.html)
 

@@ -1,7 +1,9 @@
 ---
 title: "Capela de Nossa Senhora dos Matos (Sua origem histórica)"
-original: "https://motg.blogs.sapo.pt/35494__c0734bda.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/35494__c0734bda.html](https://motg.blogs.sapo.pt/35494__c0734bda.html)*
 
 ## [Capela de Nossa Senhora dos Matos (Sua origem histórica)](https://motg.blogs.sapo.pt/35494.html)
 

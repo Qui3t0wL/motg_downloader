@@ -1,7 +1,9 @@
 ---
 title: "Emílio - um homem que lançava foguetes"
-original: "https://motg.blogs.sapo.pt/43112__9bc21e2c.html"
+draft: false
 ---
+
+*Publicado originalmente em [https://motg.blogs.sapo.pt/43112__9bc21e2c.html](https://motg.blogs.sapo.pt/43112__9bc21e2c.html)*
 
 ## [Emílio - um homem que lançava foguetes](https://motg.blogs.sapo.pt/43112.html)
 
