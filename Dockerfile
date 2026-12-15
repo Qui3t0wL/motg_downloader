@@ -1,7 +1,7 @@
 # 1) descarrega o tema PaperMod e constroi o site com Hugo
 FROM hugomods/hugo:exts AS build
 WORKDIR /src
-ADD https://github.com/adityatelange/hugo-PaperMod/archive/refs/heads/master.tar.gz /tmp/papermod.tar.gz
+ADD https://github.com/adityatelange/hugo-PaperMod/archive/refs/tags/v8.0.tar.gz /tmp/papermod.tar.gz
 RUN mkdir -p themes/PaperMod && tar -xzf /tmp/papermod.tar.gz -C themes/PaperMod --strip-components=1
 COPY . .
 RUN hugo --minify
