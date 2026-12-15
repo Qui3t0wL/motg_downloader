@@ -1,4 +1,0 @@
----
-title: "Pesquisar"
-layout: "buscar"
----
