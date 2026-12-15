@@ -1,4 +1,4 @@
-# 1) descarrega o tema PaperMod e constroi o site com Hugo
+# 1) descarrega o tema PaperMod e constroi o site com Hugo (versao fixa, sem minificar)
 FROM debian:bookworm-slim AS build
 ARG HUGO_VERSION=0.158.0
 ADD https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz /tmp/hugo.tar.gz
@@ -9,13 +9,7 @@ RUN mkdir -p themes/PaperMod && tar -xzf /tmp/papermod.tar.gz -C themes/PaperMod
 COPY . .
 RUN hugo
 
-# 2) cria o indice de pesquisa em texto integral com Pagefind
-FROM node:22-slim AS pesquisa
-WORKDIR /site
-COPY --from=build /src/public ./public
-RUN npm install -g pagefind@1 --no-audit --no-fund  && pagefind --site public --verbose
-
-# 3) serve os ficheiros estaticos
+# 2) serve os ficheiros estaticos
 FROM nginx:alpine
-COPY --from=pesquisa /site/public /usr/share/nginx/html
+COPY --from=build /src/public /usr/share/nginx/html
 EXPOSE 80
